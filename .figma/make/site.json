@@ -1,0 +1,11 @@
+{
+  "title": "Document Tracker",
+  "description": "A simple document tracking system for college administrators to manage submissions, review status, and remarks while keeping records organized and up to date.",
+  "icons": {
+    "icon": "/favicon.svg"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
